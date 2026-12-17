@@ -510,3 +510,4 @@ contextweb.com, 562827, RESELLER, 89ff185a4c4e857c
 pubmatic.com, 159668, RESELLER, 5d62403b186f2ace
 onetag.com, 5d1628750185ace, RESELLER
 lijit.com, 273644, RESELLER, fafdf38b16bf6b2b
+google.com, pub-1069547730482084, DIRECT, f08c47fec0942fa0
